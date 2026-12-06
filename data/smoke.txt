@@ -1,0 +1,5 @@
+﻿Retention Policy for Student Records
+
+Student exam scripts must be retained for four years after the academic year ends.
+The retention period for admission applications is two years.
+Discarded records must be securely destroyed.

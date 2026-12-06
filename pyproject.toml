@@ -1,13 +1,22 @@
 [project]
-name = "ansar"
+name = "ansar-rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Secure local retrieval-augmented generation application"
 readme = "README.md"
 authors = [
     { name = "Mojeed-1", email = "adeolakunbimajkab@gmail.com" }
 ]
-requires-python = ">=3.15"
-dependencies = []
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.0",
+    "fastapi>=0.115",
+    "openai>=1.0",
+    "pypdf>=5.0",
+    "python-docx>=1.1",
+    "sentence-transformers>=3.0",
+    "streamlit>=1.40",
+    "uvicorn>=0.34",
+]
 
 [project.scripts]
 ansar = "ansar:main"
@@ -15,3 +24,6 @@ ansar = "ansar:main"
 [build-system]
 requires = ["uv_build>=0.13.11,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
